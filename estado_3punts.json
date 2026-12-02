@@ -1,5 +1,5 @@
 {
-  "__hash__": "d1c507e4a0067fe2cdac58e3844bef71",
+  "__hash__": "c80e8081db854162dd295df7eec01c52",
   "obras": {
     "https://www.3punts.com/es/shop/artwork/vincent-vega-pulp-fiction": {
       "titulo": "",
@@ -880,6 +880,30 @@
       "precio_num": 1800.0,
       "estado": "disponible",
       "url": "https://www.3punts.com/es/shop/artwork/cup-trouble"
+    },
+    "https://www.3punts.com/es/shop/artwork/three-fresh-ideas": {
+      "titulo": "",
+      "artista": "Bart Calero",
+      "precio": "1 800,00 €",
+      "precio_num": 1800.0,
+      "estado": "disponible",
+      "url": "https://www.3punts.com/es/shop/artwork/three-fresh-ideas"
+    },
+    "https://www.3punts.com/es/shop/artwork/on-off": {
+      "titulo": "",
+      "artista": "Bart Calero",
+      "precio": "1 800,00 €",
+      "precio_num": 1800.0,
+      "estado": "disponible",
+      "url": "https://www.3punts.com/es/shop/artwork/on-off"
+    },
+    "https://www.3punts.com/es/shop/artwork/little-clown": {
+      "titulo": "",
+      "artista": "Bart Calero",
+      "precio": "1 800,00 €",
+      "precio_num": 1800.0,
+      "estado": "disponible",
+      "url": "https://www.3punts.com/es/shop/artwork/little-clown"
     },
     "https://www.3punts.com/es/shop/artwork/mediterrania": {
       "titulo": "",
@@ -5736,30 +5760,6 @@
       "precio_num": 1800.0,
       "estado": "disponible",
       "url": "https://www.3punts.com/es/shop/artwork/limbo-fluo-pink-santiago-picatoste"
-    },
-    "https://www.3punts.com/es/shop/artwork/limbo-fluo-yellow-santiago-picatoste": {
-      "titulo": "",
-      "artista": "Santiago Picatoste",
-      "precio": "1 800,00 €",
-      "precio_num": 1800.0,
-      "estado": "disponible",
-      "url": "https://www.3punts.com/es/shop/artwork/limbo-fluo-yellow-santiago-picatoste"
-    },
-    "https://www.3punts.com/es/shop/artwork/santiago-picatoste-chirality-2": {
-      "titulo": "",
-      "artista": "Santiago Picatoste",
-      "precio": "3 300,00 €",
-      "precio_num": 3300.0,
-      "estado": "disponible",
-      "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-chirality-2"
-    },
-    "https://www.3punts.com/es/shop/artwork/santiago-picatoste-chirality-9": {
-      "titulo": "",
-      "artista": "Santiago Picatoste",
-      "precio": "3 300,00 €",
-      "precio_num": 3300.0,
-      "estado": "disponible",
-      "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-chirality-9"
     }
   }
 }
