@@ -12600,5 +12600,59 @@
     "precio_num": 0.0,
     "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-event-horizon-ii",
     "fecha": "26/11/2026 16:04"
+  },
+  {
+    "tipo": "nueva",
+    "titulo": "",
+    "artista": "Bart Calero",
+    "precio": "1 800,00 €",
+    "precio_num": 1800.0,
+    "url": "https://www.3punts.com/es/shop/artwork/three-fresh-ideas",
+    "fecha": "02/12/2026 08:29"
+  },
+  {
+    "tipo": "nueva",
+    "titulo": "",
+    "artista": "Bart Calero",
+    "precio": "1 800,00 €",
+    "precio_num": 1800.0,
+    "url": "https://www.3punts.com/es/shop/artwork/on-off",
+    "fecha": "02/12/2026 08:29"
+  },
+  {
+    "tipo": "nueva",
+    "titulo": "",
+    "artista": "Bart Calero",
+    "precio": "1 800,00 €",
+    "precio_num": 1800.0,
+    "url": "https://www.3punts.com/es/shop/artwork/little-clown",
+    "fecha": "02/12/2026 08:29"
+  },
+  {
+    "tipo": "desaparecida",
+    "titulo": "",
+    "artista": "Santiago Picatoste",
+    "precio": "1 800,00 €",
+    "precio_num": 1800.0,
+    "url": "https://www.3punts.com/es/shop/artwork/limbo-fluo-yellow-santiago-picatoste",
+    "fecha": "02/12/2026 08:29"
+  },
+  {
+    "tipo": "desaparecida",
+    "titulo": "",
+    "artista": "Santiago Picatoste",
+    "precio": "3 300,00 €",
+    "precio_num": 3300.0,
+    "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-chirality-2",
+    "fecha": "02/12/2026 08:29"
+  },
+  {
+    "tipo": "desaparecida",
+    "titulo": "",
+    "artista": "Santiago Picatoste",
+    "precio": "3 300,00 €",
+    "precio_num": 3300.0,
+    "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-chirality-9",
+    "fecha": "02/12/2026 08:29"
   }
 ]
