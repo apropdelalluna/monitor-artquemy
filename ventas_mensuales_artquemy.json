@@ -8525,5 +8525,16 @@
       "tipo": "vendida",
       "url": "https://artquemy.com/producto/bolsa-de-naranjas/"
     }
+  ],
+  "2026-12": [
+    {
+      "fecha": "02/12/2026 08:24",
+      "artista": "Ciro Marra",
+      "obra": "Resistenza (la pelle dell’anima)",
+      "precio": "€3.800,00",
+      "precio_num": 3800.0,
+      "tipo": "vendida",
+      "url": "https://artquemy.com/producto/resistenza-la-pelle-dellanima/"
+    }
   ]
 }
