@@ -1,5 +1,5 @@
 {
-  "__hash__": "c80e8081db854162dd295df7eec01c52",
+  "__hash__": "4d29f3657fe6c09bef17f07e608f3258",
   "obras": {
     "https://www.3punts.com/es/shop/artwork/vincent-vega-pulp-fiction": {
       "titulo": "",
@@ -2866,11 +2866,11 @@
       "url": "https://www.3punts.com/es/shop/artwork/carreteras-o-barrancos-ix"
     },
     "https://www.3punts.com/es/shop/artwork/carreteras-o-barrancos-x": {
-      "titulo": "",
+      "titulo": "Carreteras O Barrancos X",
       "artista": "Kiko Miyares",
-      "precio": "3 600,00 €",
-      "precio_num": 3600.0,
-      "estado": "disponible",
+      "precio": "Precio no disponible",
+      "precio_num": 0.0,
+      "estado": "vendido",
       "url": "https://www.3punts.com/es/shop/artwork/carreteras-o-barrancos-x"
     },
     "https://www.3punts.com/es/shop/artwork/los-hermanos-macana": {
