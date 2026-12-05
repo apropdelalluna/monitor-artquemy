@@ -12654,5 +12654,14 @@
     "precio_num": 3300.0,
     "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-chirality-9",
     "fecha": "02/12/2026 08:29"
+  },
+  {
+    "tipo": "vendida",
+    "titulo": "Carreteras O Barrancos X",
+    "artista": "Kiko Miyares",
+    "precio": "3 600,00 €",
+    "precio_num": 3600.0,
+    "url": "https://www.3punts.com/es/shop/artwork/carreteras-o-barrancos-x",
+    "fecha": "05/12/2026 09:30"
   }
 ]
