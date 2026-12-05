@@ -2011,5 +2011,15 @@
       "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-event-horizon-ii"
     }
   ],
-  "2026-12": []
+  "2026-12": [
+    {
+      "fecha": "05/12/2026 09:30",
+      "artista": "Kiko Miyares",
+      "obra": "Carreteras O Barrancos X",
+      "precio": "3 600,00 €",
+      "precio_num": 3600.0,
+      "tipo": "vendida",
+      "url": "https://www.3punts.com/es/shop/artwork/carreteras-o-barrancos-x"
+    }
+  ]
 }
