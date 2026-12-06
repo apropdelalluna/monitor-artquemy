@@ -8535,6 +8535,24 @@
       "precio_num": 3800.0,
       "tipo": "vendida",
       "url": "https://artquemy.com/producto/resistenza-la-pelle-dellanima/"
+    },
+    {
+      "fecha": "06/12/2026 19:25",
+      "artista": "El Xupet Negre",
+      "obra": "One Dopepope",
+      "precio": "€1.600,00",
+      "precio_num": 1600.0,
+      "tipo": "vendida",
+      "url": "https://artquemy.com/producto/one-dopepope/"
+    },
+    {
+      "fecha": "06/12/2026 19:25",
+      "artista": "El Xupet Negre",
+      "obra": "Las Santas",
+      "precio": "€1.500,00",
+      "precio_num": 1500.0,
+      "tipo": "vendida",
+      "url": "https://artquemy.com/producto/las-santas/"
     }
   ]
 }
