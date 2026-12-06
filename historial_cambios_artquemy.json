@@ -1,15 +1,6 @@
 [
   {
     "tipo": "desaparecida",
-    "titulo": "Sardanes",
-    "artista": "Catapop",
-    "precio": "SOLD",
-    "precio_num": 0.0,
-    "url": "https://artquemy.com/producto/sardanes/",
-    "fecha": "15/10/2026 14:39"
-  },
-  {
-    "tipo": "desaparecida",
     "titulo": "Carmen Amaya",
     "artista": "Catapop",
     "precio": "SOLD",
@@ -9469,6 +9460,26 @@
         "precio": "€70,00",
         "precio_num": 70.0,
         "url": "https://artquemy.com/producto/carnaval/"
+      }
+    ]
+  },
+  {
+    "fecha": "06/12/2026 19:25",
+    "artista": "El Xupet Negre",
+    "cambios_obras": [
+      {
+        "tipo": "vendida",
+        "titulo": "One Dopepope",
+        "precio": "€1.600,00",
+        "precio_num": 1600.0,
+        "url": "https://artquemy.com/producto/one-dopepope/"
+      },
+      {
+        "tipo": "vendida",
+        "titulo": "Las Santas",
+        "precio": "€1.500,00",
+        "precio_num": 1500.0,
+        "url": "https://artquemy.com/producto/las-santas/"
       }
     ]
   }
