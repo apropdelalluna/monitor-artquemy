@@ -2020,6 +2020,24 @@
       "precio_num": 3600.0,
       "tipo": "vendida",
       "url": "https://www.3punts.com/es/shop/artwork/carreteras-o-barrancos-x"
+    },
+    {
+      "fecha": "07/12/2026 22:03",
+      "artista": "Bart Calero",
+      "obra": "Mediterrania Ii",
+      "precio": "1 800,00 €",
+      "precio_num": 1800.0,
+      "tipo": "vendida",
+      "url": "https://www.3punts.com/es/shop/artwork/mediterrania-ii"
+    },
+    {
+      "fecha": "07/12/2026 22:03",
+      "artista": "Marcel Marti",
+      "obra": "Sin Titulo I Marcel Marti",
+      "precio": "500,00 €",
+      "precio_num": 500.0,
+      "tipo": "vendida",
+      "url": "https://www.3punts.com/es/shop/artwork/sin-titulo-i-marcel-marti"
     }
   ]
 }
