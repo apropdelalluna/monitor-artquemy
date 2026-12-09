@@ -1,5 +1,5 @@
 {
-  "__hash__": "0e55b1075f1fc1464f16cfb47001f557",
+  "__hash__": "3efbb8746547c4d1435889cc2f125993",
   "obras": {
     "https://www.3punts.com/es/shop/artwork/vincent-vega-pulp-fiction": {
       "titulo": "",
@@ -905,6 +905,14 @@
       "estado": "disponible",
       "url": "https://www.3punts.com/es/shop/artwork/little-clown"
     },
+    "https://www.3punts.com/es/shop/artwork/limited-space": {
+      "titulo": "",
+      "artista": "Bart Calero",
+      "precio": "1 800,00 €",
+      "precio_num": 1800.0,
+      "estado": "disponible",
+      "url": "https://www.3punts.com/es/shop/artwork/limited-space"
+    },
     "https://www.3punts.com/es/shop/artwork/mediterrania": {
       "titulo": "",
       "artista": "Bart Calero",
@@ -1498,11 +1506,11 @@
       "url": "https://www.3punts.com/es/shop/artwork/lollipop-lady-toy-edition-gerard-mas"
     },
     "https://www.3punts.com/es/shop/artwork/dama-del-espantasuegras-gerard-mas": {
-      "titulo": "Dama Del Espantasuegras Gerard Mas",
+      "titulo": "",
       "artista": "Gerard Mas",
-      "precio": "Precio no disponible",
-      "precio_num": 0.0,
-      "estado": "vendido",
+      "precio": "4 800,00 €",
+      "precio_num": 4800.0,
+      "estado": "disponible",
       "url": "https://www.3punts.com/es/shop/artwork/dama-del-espantasuegras-gerard-mas"
     },
     "https://www.3punts.com/es/shop/artwork/gerard-masdama-de-baqueira": {
@@ -5752,14 +5760,6 @@
       "precio_num": 1800.0,
       "estado": "disponible",
       "url": "https://www.3punts.com/es/shop/artwork/limbo-fluo-orange-santiago-picatoste"
-    },
-    "https://www.3punts.com/es/shop/artwork/limbo-fluo-pink-santiago-picatoste": {
-      "titulo": "",
-      "artista": "Santiago Picatoste",
-      "precio": "1 800,00 €",
-      "precio_num": 1800.0,
-      "estado": "disponible",
-      "url": "https://www.3punts.com/es/shop/artwork/limbo-fluo-pink-santiago-picatoste"
     }
   }
 }
