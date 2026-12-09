@@ -12681,5 +12681,32 @@
     "precio_num": 500.0,
     "url": "https://www.3punts.com/es/shop/artwork/sin-titulo-i-marcel-marti",
     "fecha": "07/12/2026 22:03"
+  },
+  {
+    "tipo": "nueva",
+    "titulo": "",
+    "artista": "Bart Calero",
+    "precio": "1 800,00 €",
+    "precio_num": 1800.0,
+    "url": "https://www.3punts.com/es/shop/artwork/limited-space",
+    "fecha": "09/12/2026 19:44"
+  },
+  {
+    "tipo": "nueva",
+    "titulo": "",
+    "artista": "Gerard Mas",
+    "precio": "4 800,00 €",
+    "precio_num": 4800.0,
+    "url": "https://www.3punts.com/es/shop/artwork/dama-del-espantasuegras-gerard-mas",
+    "fecha": "09/12/2026 19:44"
+  },
+  {
+    "tipo": "desaparecida",
+    "titulo": "",
+    "artista": "Santiago Picatoste",
+    "precio": "1 800,00 €",
+    "precio_num": 1800.0,
+    "url": "https://www.3punts.com/es/shop/artwork/limbo-fluo-pink-santiago-picatoste",
+    "fecha": "09/12/2026 19:44"
   }
 ]
