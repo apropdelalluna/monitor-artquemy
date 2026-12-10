@@ -1,5 +1,5 @@
 {
-  "__hash__": "3efbb8746547c4d1435889cc2f125993",
+  "__hash__": "1d47a0af9fedaa63b2f6b0faabd9dc09",
   "obras": {
     "https://www.3punts.com/es/shop/artwork/vincent-vega-pulp-fiction": {
       "titulo": "",
@@ -832,6 +832,54 @@
       "precio_num": 6000.0,
       "estado": "disponible",
       "url": "https://www.3punts.com/es/shop/artwork/antonio-beneytoserie-color-1"
+    },
+    "https://www.3punts.com/es/shop/artwork/perception": {
+      "titulo": "",
+      "artista": "Antonio Ceballos",
+      "precio": "1 800,00 €",
+      "precio_num": 1800.0,
+      "estado": "disponible",
+      "url": "https://www.3punts.com/es/shop/artwork/perception"
+    },
+    "https://www.3punts.com/es/shop/artwork/el-sol": {
+      "titulo": "",
+      "artista": "Antonio Ceballos",
+      "precio": "2 500,00 €",
+      "precio_num": 2500.0,
+      "estado": "disponible",
+      "url": "https://www.3punts.com/es/shop/artwork/el-sol"
+    },
+    "https://www.3punts.com/es/shop/artwork/conexion": {
+      "titulo": "",
+      "artista": "Antonio Ceballos",
+      "precio": "3 800,00 €",
+      "precio_num": 3800.0,
+      "estado": "disponible",
+      "url": "https://www.3punts.com/es/shop/artwork/conexion"
+    },
+    "https://www.3punts.com/es/shop/artwork/interdimensional": {
+      "titulo": "",
+      "artista": "Antonio Ceballos",
+      "precio": "4 300,00 €",
+      "precio_num": 4300.0,
+      "estado": "disponible",
+      "url": "https://www.3punts.com/es/shop/artwork/interdimensional"
+    },
+    "https://www.3punts.com/es/shop/artwork/fiesta": {
+      "titulo": "",
+      "artista": "Antonio Ceballos",
+      "precio": "4 300,00 €",
+      "precio_num": 4300.0,
+      "estado": "disponible",
+      "url": "https://www.3punts.com/es/shop/artwork/fiesta"
+    },
+    "https://www.3punts.com/es/shop/artwork/awakening": {
+      "titulo": "",
+      "artista": "Antonio Ceballos",
+      "precio": "4 500,00 €",
+      "precio_num": 4500.0,
+      "estado": "disponible",
+      "url": "https://www.3punts.com/es/shop/artwork/awakening"
     },
     "https://www.3punts.com/es/shop/artwork/new-horns": {
       "titulo": "",
@@ -5712,54 +5760,6 @@
       "precio_num": 0.0,
       "estado": "disponible",
       "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-mapped"
-    },
-    "https://www.3punts.com/es/shop/artwork/santiago-picatoste-limbo-canvas-fluo-i": {
-      "titulo": "",
-      "artista": "Santiago Picatoste",
-      "precio": "Consultar precio",
-      "precio_num": 0.0,
-      "estado": "disponible",
-      "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-limbo-canvas-fluo-i"
-    },
-    "https://www.3punts.com/es/shop/artwork/santiago-picatoste-between": {
-      "titulo": "Santiago Picatoste Between",
-      "artista": "Santiago Picatoste",
-      "precio": "Precio no disponible",
-      "precio_num": 0.0,
-      "estado": "vendido",
-      "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-between"
-    },
-    "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-lux-i": {
-      "titulo": "",
-      "artista": "Santiago Picatoste",
-      "precio": "8 000,00 €",
-      "precio_num": 8000.0,
-      "estado": "disponible",
-      "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-lux-i"
-    },
-    "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-tenebrae-i": {
-      "titulo": "",
-      "artista": "Santiago Picatoste",
-      "precio": "8 000,00 €",
-      "precio_num": 8000.0,
-      "estado": "disponible",
-      "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-tenebrae-i"
-    },
-    "https://www.3punts.com/es/shop/artwork/santiago-picatoste-oublie-i": {
-      "titulo": "",
-      "artista": "Santiago Picatoste",
-      "precio": "8 000,00 €",
-      "precio_num": 8000.0,
-      "estado": "disponible",
-      "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-oublie-i"
-    },
-    "https://www.3punts.com/es/shop/artwork/limbo-fluo-orange-santiago-picatoste": {
-      "titulo": "",
-      "artista": "Santiago Picatoste",
-      "precio": "1 800,00 €",
-      "precio_num": 1800.0,
-      "estado": "disponible",
-      "url": "https://www.3punts.com/es/shop/artwork/limbo-fluo-orange-santiago-picatoste"
     }
   }
 }
