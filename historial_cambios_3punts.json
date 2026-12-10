@@ -12708,5 +12708,113 @@
     "precio_num": 1800.0,
     "url": "https://www.3punts.com/es/shop/artwork/limbo-fluo-pink-santiago-picatoste",
     "fecha": "09/12/2026 19:44"
+  },
+  {
+    "tipo": "nueva",
+    "titulo": "",
+    "artista": "Antonio Ceballos",
+    "precio": "1 800,00 €",
+    "precio_num": 1800.0,
+    "url": "https://www.3punts.com/es/shop/artwork/perception",
+    "fecha": "10/12/2026 19:21"
+  },
+  {
+    "tipo": "nueva",
+    "titulo": "",
+    "artista": "Antonio Ceballos",
+    "precio": "2 500,00 €",
+    "precio_num": 2500.0,
+    "url": "https://www.3punts.com/es/shop/artwork/el-sol",
+    "fecha": "10/12/2026 19:21"
+  },
+  {
+    "tipo": "nueva",
+    "titulo": "",
+    "artista": "Antonio Ceballos",
+    "precio": "3 800,00 €",
+    "precio_num": 3800.0,
+    "url": "https://www.3punts.com/es/shop/artwork/conexion",
+    "fecha": "10/12/2026 19:21"
+  },
+  {
+    "tipo": "nueva",
+    "titulo": "",
+    "artista": "Antonio Ceballos",
+    "precio": "4 300,00 €",
+    "precio_num": 4300.0,
+    "url": "https://www.3punts.com/es/shop/artwork/interdimensional",
+    "fecha": "10/12/2026 19:21"
+  },
+  {
+    "tipo": "nueva",
+    "titulo": "",
+    "artista": "Antonio Ceballos",
+    "precio": "4 300,00 €",
+    "precio_num": 4300.0,
+    "url": "https://www.3punts.com/es/shop/artwork/fiesta",
+    "fecha": "10/12/2026 19:21"
+  },
+  {
+    "tipo": "nueva",
+    "titulo": "",
+    "artista": "Antonio Ceballos",
+    "precio": "4 500,00 €",
+    "precio_num": 4500.0,
+    "url": "https://www.3punts.com/es/shop/artwork/awakening",
+    "fecha": "10/12/2026 19:21"
+  },
+  {
+    "tipo": "desaparecida",
+    "titulo": "",
+    "artista": "Santiago Picatoste",
+    "precio": "Consultar precio",
+    "precio_num": 0.0,
+    "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-limbo-canvas-fluo-i",
+    "fecha": "10/12/2026 19:21"
+  },
+  {
+    "tipo": "desaparecida",
+    "titulo": "Santiago Picatoste Between",
+    "artista": "Santiago Picatoste",
+    "precio": "Precio no disponible",
+    "precio_num": 0.0,
+    "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-between",
+    "fecha": "10/12/2026 19:21"
+  },
+  {
+    "tipo": "desaparecida",
+    "titulo": "",
+    "artista": "Santiago Picatoste",
+    "precio": "8 000,00 €",
+    "precio_num": 8000.0,
+    "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-lux-i",
+    "fecha": "10/12/2026 19:21"
+  },
+  {
+    "tipo": "desaparecida",
+    "titulo": "",
+    "artista": "Santiago Picatoste",
+    "precio": "8 000,00 €",
+    "precio_num": 8000.0,
+    "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-tenebrae-i",
+    "fecha": "10/12/2026 19:21"
+  },
+  {
+    "tipo": "desaparecida",
+    "titulo": "",
+    "artista": "Santiago Picatoste",
+    "precio": "8 000,00 €",
+    "precio_num": 8000.0,
+    "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-oublie-i",
+    "fecha": "10/12/2026 19:21"
+  },
+  {
+    "tipo": "desaparecida",
+    "titulo": "",
+    "artista": "Santiago Picatoste",
+    "precio": "1 800,00 €",
+    "precio_num": 1800.0,
+    "url": "https://www.3punts.com/es/shop/artwork/limbo-fluo-orange-santiago-picatoste",
+    "fecha": "10/12/2026 19:21"
   }
 ]
