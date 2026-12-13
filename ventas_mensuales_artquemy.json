@@ -8553,6 +8553,15 @@
       "precio_num": 1500.0,
       "tipo": "vendida",
       "url": "https://artquemy.com/producto/las-santas/"
+    },
+    {
+      "fecha": "13/12/2026 19:07",
+      "artista": "Urban Flowers",
+      "obra": "Wait ! The heart",
+      "precio": "€190,00",
+      "precio_num": 190.0,
+      "tipo": "vendida",
+      "url": "https://artquemy.com/producto/wait-the-heart/"
     }
   ]
 }
