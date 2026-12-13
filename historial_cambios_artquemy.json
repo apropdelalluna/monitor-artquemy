@@ -1,15 +1,6 @@
 [
   {
     "tipo": "desaparecida",
-    "titulo": "Castellers",
-    "artista": "Catapop",
-    "precio": "SOLD",
-    "precio_num": 0.0,
-    "url": "https://artquemy.com/producto/castellers/",
-    "fecha": "15/10/2026 14:39"
-  },
-  {
-    "tipo": "desaparecida",
     "titulo": "Pau Casals",
     "artista": "Catapop",
     "precio": "€3.200,00",
@@ -9478,5 +9469,18 @@
     "fecha": "13/12/2026 07:01",
     "artista": "KST",
     "cambios_obras": []
+  },
+  {
+    "fecha": "13/12/2026 19:07",
+    "artista": "Urban Flowers",
+    "cambios_obras": [
+      {
+        "tipo": "vendida",
+        "titulo": "Wait ! The heart",
+        "precio": "€190,00",
+        "precio_num": 190.0,
+        "url": "https://artquemy.com/producto/wait-the-heart/"
+      }
+    ]
   }
 ]
