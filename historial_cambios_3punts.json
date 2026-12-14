@@ -12816,5 +12816,33 @@
     "precio_num": 1800.0,
     "url": "https://www.3punts.com/es/shop/artwork/limbo-fluo-orange-santiago-picatoste",
     "fecha": "10/12/2026 19:21"
+  },
+  {
+    "tipo": "precio_cambiado",
+    "titulo": "",
+    "artista": "Santiago Picatoste",
+    "precio": "7 500,00 €",
+    "precio_num": 7500.0,
+    "precio_anterior": "6 500,00 €",
+    "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-event-horizon-i",
+    "fecha": "14/12/2026 15:59"
+  },
+  {
+    "tipo": "nueva_vendida",
+    "titulo": "Santiago Picatoste Between",
+    "artista": "Santiago Picatoste",
+    "precio": "Precio no disponible",
+    "precio_num": 0.0,
+    "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-between",
+    "fecha": "14/12/2026 15:59"
+  },
+  {
+    "tipo": "desaparecida",
+    "titulo": "",
+    "artista": "Santiago Picatoste",
+    "precio": "Consultar precio",
+    "precio_num": 0.0,
+    "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-mapped",
+    "fecha": "14/12/2026 15:59"
   }
 ]
