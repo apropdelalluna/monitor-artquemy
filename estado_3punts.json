@@ -1,5 +1,5 @@
 {
-  "__hash__": "1d47a0af9fedaa63b2f6b0faabd9dc09",
+  "__hash__": "ec56c7e025496241a0ab534c37607ea1",
   "obras": {
     "https://www.3punts.com/es/shop/artwork/vincent-vega-pulp-fiction": {
       "titulo": "",
@@ -5684,26 +5684,10 @@
     "https://www.3punts.com/es/shop/artwork/santiago-picatoste-ad-terminum": {
       "titulo": "",
       "artista": "Santiago Picatoste",
-      "precio": "Consultar precio",
-      "precio_num": 0.0,
+      "precio": "13 500,00 €",
+      "precio_num": 13500.0,
       "estado": "disponible",
       "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-ad-terminum"
-    },
-    "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-astartes-i": {
-      "titulo": "",
-      "artista": "Santiago Picatoste",
-      "precio": "Consultar precio",
-      "precio_num": 0.0,
-      "estado": "disponible",
-      "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-astartes-i"
-    },
-    "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-astartes-ii": {
-      "titulo": "",
-      "artista": "Santiago Picatoste",
-      "precio": "Consultar precio",
-      "precio_num": 0.0,
-      "estado": "disponible",
-      "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-astartes-ii"
     },
     "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-pangea-i": {
       "titulo": "Santiago Picatoste Atlas Pangea I",
@@ -5713,53 +5697,69 @@
       "estado": "vendido",
       "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-pangea-i"
     },
-    "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-sororitas-i": {
+    "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-event-horizon-i": {
       "titulo": "",
       "artista": "Santiago Picatoste",
-      "precio": "Consultar precio",
-      "precio_num": 0.0,
+      "precio": "7 500,00 €",
+      "precio_num": 7500.0,
       "estado": "disponible",
-      "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-sororitas-i"
-    },
-    "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-sororitas-ii": {
-      "titulo": "",
-      "artista": "Santiago Picatoste",
-      "precio": "Consultar precio",
-      "precio_num": 0.0,
-      "estado": "disponible",
-      "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-sororitas-ii"
+      "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-event-horizon-i"
     },
     "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-hyperion-i": {
       "titulo": "",
       "artista": "Santiago Picatoste",
-      "precio": "Consultar precio",
-      "precio_num": 0.0,
+      "precio": "11 200,00 €",
+      "precio_num": 11200.0,
       "estado": "disponible",
       "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-hyperion-i"
     },
     "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-hyperion-ii": {
       "titulo": "",
       "artista": "Santiago Picatoste",
-      "precio": "Consultar precio",
-      "precio_num": 0.0,
+      "precio": "11 200,00 €",
+      "precio_num": 11200.0,
       "estado": "disponible",
       "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-hyperion-ii"
     },
-    "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-event-horizon-i": {
+    "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-sororitas-i": {
       "titulo": "",
       "artista": "Santiago Picatoste",
-      "precio": "6 500,00 €",
-      "precio_num": 6500.0,
+      "precio": "12 000,00 €",
+      "precio_num": 12000.0,
       "estado": "disponible",
-      "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-event-horizon-i"
+      "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-sororitas-i"
     },
-    "https://www.3punts.com/es/shop/artwork/santiago-picatoste-mapped": {
+    "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-sororitas-ii": {
       "titulo": "",
       "artista": "Santiago Picatoste",
-      "precio": "Consultar precio",
-      "precio_num": 0.0,
+      "precio": "12 000,00 €",
+      "precio_num": 12000.0,
       "estado": "disponible",
-      "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-mapped"
+      "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-sororitas-ii"
+    },
+    "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-astartes-i": {
+      "titulo": "",
+      "artista": "Santiago Picatoste",
+      "precio": "16 000,00 €",
+      "precio_num": 16000.0,
+      "estado": "disponible",
+      "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-astartes-i"
+    },
+    "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-astartes-ii": {
+      "titulo": "",
+      "artista": "Santiago Picatoste",
+      "precio": "16 000,00 €",
+      "precio_num": 16000.0,
+      "estado": "disponible",
+      "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-astartes-ii"
+    },
+    "https://www.3punts.com/es/shop/artwork/santiago-picatoste-between": {
+      "titulo": "Santiago Picatoste Between",
+      "artista": "Santiago Picatoste",
+      "precio": "Precio no disponible",
+      "precio_num": 0.0,
+      "estado": "vendido",
+      "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-between"
     }
   }
 }
