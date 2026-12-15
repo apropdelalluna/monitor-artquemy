@@ -1,5 +1,5 @@
 {
-  "__hash__": "ec56c7e025496241a0ab534c37607ea1",
+  "__hash__": "a640ddebdcfe2dc2cf245b61b853ca0f",
   "obras": {
     "https://www.3punts.com/es/shop/artwork/vincent-vega-pulp-fiction": {
       "titulo": "",
@@ -960,6 +960,46 @@
       "precio_num": 1800.0,
       "estado": "disponible",
       "url": "https://www.3punts.com/es/shop/artwork/limited-space"
+    },
+    "https://www.3punts.com/es/shop/artwork/mediterrania-iii": {
+      "titulo": "",
+      "artista": "Bart Calero",
+      "precio": "1 800,00 €",
+      "precio_num": 1800.0,
+      "estado": "disponible",
+      "url": "https://www.3punts.com/es/shop/artwork/mediterrania-iii"
+    },
+    "https://www.3punts.com/es/shop/artwork/cactus-0": {
+      "titulo": "",
+      "artista": "Bart Calero",
+      "precio": "1 800,00 €",
+      "precio_num": 1800.0,
+      "estado": "disponible",
+      "url": "https://www.3punts.com/es/shop/artwork/cactus-0"
+    },
+    "https://www.3punts.com/es/shop/artwork/pedra-seca": {
+      "titulo": "",
+      "artista": "Bart Calero",
+      "precio": "1 800,00 €",
+      "precio_num": 1800.0,
+      "estado": "disponible",
+      "url": "https://www.3punts.com/es/shop/artwork/pedra-seca"
+    },
+    "https://www.3punts.com/es/shop/artwork/mediterrania-iv": {
+      "titulo": "",
+      "artista": "Bart Calero",
+      "precio": "1 800,00 €",
+      "precio_num": 1800.0,
+      "estado": "disponible",
+      "url": "https://www.3punts.com/es/shop/artwork/mediterrania-iv"
+    },
+    "https://www.3punts.com/es/shop/artwork/cactus-ii": {
+      "titulo": "",
+      "artista": "Bart Calero",
+      "precio": "1 800,00 €",
+      "precio_num": 1800.0,
+      "estado": "disponible",
+      "url": "https://www.3punts.com/es/shop/artwork/cactus-ii"
     },
     "https://www.3punts.com/es/shop/artwork/mediterrania": {
       "titulo": "",
@@ -5720,46 +5760,6 @@
       "precio_num": 11200.0,
       "estado": "disponible",
       "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-hyperion-ii"
-    },
-    "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-sororitas-i": {
-      "titulo": "",
-      "artista": "Santiago Picatoste",
-      "precio": "12 000,00 €",
-      "precio_num": 12000.0,
-      "estado": "disponible",
-      "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-sororitas-i"
-    },
-    "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-sororitas-ii": {
-      "titulo": "",
-      "artista": "Santiago Picatoste",
-      "precio": "12 000,00 €",
-      "precio_num": 12000.0,
-      "estado": "disponible",
-      "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-sororitas-ii"
-    },
-    "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-astartes-i": {
-      "titulo": "",
-      "artista": "Santiago Picatoste",
-      "precio": "16 000,00 €",
-      "precio_num": 16000.0,
-      "estado": "disponible",
-      "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-astartes-i"
-    },
-    "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-astartes-ii": {
-      "titulo": "",
-      "artista": "Santiago Picatoste",
-      "precio": "16 000,00 €",
-      "precio_num": 16000.0,
-      "estado": "disponible",
-      "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-atlas-astartes-ii"
-    },
-    "https://www.3punts.com/es/shop/artwork/santiago-picatoste-between": {
-      "titulo": "Santiago Picatoste Between",
-      "artista": "Santiago Picatoste",
-      "precio": "Precio no disponible",
-      "precio_num": 0.0,
-      "estado": "vendido",
-      "url": "https://www.3punts.com/es/shop/artwork/santiago-picatoste-between"
     }
   }
 }
