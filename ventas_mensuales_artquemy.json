@@ -8589,6 +8589,42 @@
       "precio_num": 2100.0,
       "tipo": "nueva_vendida",
       "url": "https://artquemy.com/producto/caracol-paseo-de-gracia-ii/"
+    },
+    {
+      "fecha": "20/12/2026 22:29",
+      "artista": "Laura Gonballes",
+      "obra": "Embrujo",
+      "precio": "€75,00",
+      "precio_num": 75.0,
+      "tipo": "vendida",
+      "url": "https://artquemy.com/producto/embrujo/"
+    },
+    {
+      "fecha": "20/12/2026 22:29",
+      "artista": "Laura Gonballes",
+      "obra": "Mujer helecho",
+      "precio": "€75,00",
+      "precio_num": 75.0,
+      "tipo": "vendida",
+      "url": "https://artquemy.com/producto/mujer-helecho/"
+    },
+    {
+      "fecha": "20/12/2026 22:29",
+      "artista": "Laura Gonballes",
+      "obra": "Agua y fuego",
+      "precio": "€60,00",
+      "precio_num": 60.0,
+      "tipo": "vendida",
+      "url": "https://artquemy.com/producto/agua-y-fuego/"
+    },
+    {
+      "fecha": "20/12/2026 22:29",
+      "artista": "Laura Gonballes",
+      "obra": "De vueltas",
+      "precio": "€60,00",
+      "precio_num": 60.0,
+      "tipo": "vendida",
+      "url": "https://artquemy.com/producto/de-vueltas/"
     }
   ]
 }
