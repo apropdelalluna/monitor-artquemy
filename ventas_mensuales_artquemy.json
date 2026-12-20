@@ -8562,6 +8562,24 @@
       "precio_num": 190.0,
       "tipo": "vendida",
       "url": "https://artquemy.com/producto/wait-the-heart/"
+    },
+    {
+      "fecha": "20/12/2026 19:32",
+      "artista": "Ceci SN",
+      "obra": "Naked swimmers XLVII",
+      "precio": "€65,00",
+      "precio_num": 65.0,
+      "tipo": "vendida",
+      "url": "https://artquemy.com/producto/naked-swimmers-xlvii/"
+    },
+    {
+      "fecha": "20/12/2026 19:32",
+      "artista": "Ceci SN",
+      "obra": "Dancers VI",
+      "precio": "€29,00",
+      "precio_num": 29.0,
+      "tipo": "vendida",
+      "url": "https://artquemy.com/producto/dancers-vi/"
     }
   ]
 }
