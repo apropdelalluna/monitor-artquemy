@@ -8580,6 +8580,15 @@
       "precio_num": 29.0,
       "tipo": "vendida",
       "url": "https://artquemy.com/producto/dancers-vi/"
+    },
+    {
+      "fecha": "20/12/2026 20:10",
+      "artista": "Juncosa",
+      "obra": "Caracol Paseo de Grácia II",
+      "precio": "~€2.100",
+      "precio_num": 2100.0,
+      "tipo": "nueva_vendida",
+      "url": "https://artquemy.com/producto/caracol-paseo-de-gracia-ii/"
     }
   ]
 }
