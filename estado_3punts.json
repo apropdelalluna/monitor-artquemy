@@ -1,5 +1,5 @@
 {
-  "__hash__": "a640ddebdcfe2dc2cf245b61b853ca0f",
+  "__hash__": "0ed75384ca7977029d64a6012177c929",
   "obras": {
     "https://www.3punts.com/es/shop/artwork/vincent-vega-pulp-fiction": {
       "titulo": "",
@@ -4116,8 +4116,8 @@
     "https://www.3punts.com/es/shop/artwork/soul-sisters-marjolijn-mandersloot": {
       "titulo": "",
       "artista": "Marjolijn Mandersloot",
-      "precio": "Consultar precio",
-      "precio_num": 0.0,
+      "precio": "6 000,00 €",
+      "precio_num": 6000.0,
       "estado": "disponible",
       "url": "https://www.3punts.com/es/shop/artwork/soul-sisters-marjolijn-mandersloot"
     },
