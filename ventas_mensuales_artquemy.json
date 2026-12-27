@@ -8625,6 +8625,15 @@
       "precio_num": 60.0,
       "tipo": "vendida",
       "url": "https://artquemy.com/producto/de-vueltas/"
+    },
+    {
+      "fecha": "27/12/2026 22:14",
+      "artista": "Collage Volage",
+      "obra": "Dear Léon",
+      "precio": "€80,00",
+      "precio_num": 80.0,
+      "tipo": "vendida",
+      "url": "https://artquemy.com/producto/de-la-serie-collage-11/"
     }
   ]
 }
