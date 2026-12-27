@@ -2786,8 +2786,8 @@
     }
   },
   "Collage Volage": {
-    "hash": "01fc8fdd79c46f7352acfe6d97775034",
-    "texto": "Collage\nAfrica\n€\n120,00\nAdd to cart\nThis product is already in your cart\nCart\nOut of Stock\nCollage\nLotfi\nSOLD\nCollage\nRed Sheep\n€\n100,00\nAdd to cart\nThis product is already in your cart\nCart\nOut of Stock\nCollage\nMi sangre\nSOLD\nCollage\nSueño Divino\n€\n80,00\nAdd to cart\nThis product is already in your cart\nCart\nCollage\nMother\n€\n80,00\nAdd to cart\nThis product is already in your cart\nCart\nCollage\nL’heure du châtiment\n€\n80,00\nAdd to cart\nThis product is already in your cart\nCart\nOut of Stock\nCollage\nL’avalanche\nSOLD\nOut of Stock\nCollage\nChest\nSOLD\nCollage\nDear Léon\n€\n80,00\nAdd to cart\nThis product is already in your cart\nCart\nOut of Stock\nCollage\nPoursuivre des fantômes\nSOLD\nOut of Stock\nCollage\nL’élu\nSOLD\nCollage\nLe refuge\n€\n80,00\nAdd to cart\nThis product is already in your cart\nCart\nOut of Stock\nCollage\nL’enterrement du tapissier\nSOLD\nOut of Stock\nCollage\nLas dégas\nSOLD\nOut of Stock\nCollage\nNuez\nSOLD\nOut of Stock\nCollage\n13/12\nSOLD\nCollage\nPeau de cheval\n€\n50,00\nAdd to cart\nThis product is already in your cart\nCart\nCollage\nUpwards\n€\n50,00\nAdd to cart\nThis product is already in your cart\nCart\nOut of Stock\nCollage\nAliens comes from men\nSOLD\nOut of Stock\nCollage\nMiséricorde\nSOLD",
+    "hash": "26a5a069e2a711af79ef1ed5557269ba",
+    "texto": "Collage\nAfrica\n€\n120,00\nAdd to cart\nThis product is already in your cart\nCart\nOut of Stock\nCollage\nLotfi\nSOLD\nCollage\nRed Sheep\n€\n100,00\nAdd to cart\nThis product is already in your cart\nCart\nOut of Stock\nCollage\nMi sangre\nSOLD\nCollage\nSueño Divino\n€\n80,00\nAdd to cart\nThis product is already in your cart\nCart\nCollage\nMother\n€\n80,00\nAdd to cart\nThis product is already in your cart\nCart\nCollage\nL’heure du châtiment\n€\n80,00\nAdd to cart\nThis product is already in your cart\nCart\nOut of Stock\nCollage\nL’avalanche\nSOLD\nOut of Stock\nCollage\nChest\nSOLD\nOut of Stock\nCollage\nDear Léon\nSOLD\nOut of Stock\nCollage\nPoursuivre des fantômes\nSOLD\nOut of Stock\nCollage\nL’élu\nSOLD\nCollage\nLe refuge\n€\n80,00\nAdd to cart\nThis product is already in your cart\nCart\nOut of Stock\nCollage\nL’enterrement du tapissier\nSOLD\nOut of Stock\nCollage\nLas dégas\nSOLD\nOut of Stock\nCollage\nNuez\nSOLD\nOut of Stock\nCollage\n13/12\nSOLD\nCollage\nPeau de cheval\n€\n50,00\nAdd to cart\nThis product is already in your cart\nCart\nCollage\nUpwards\n€\n50,00\nAdd to cart\nThis product is already in your cart\nCart\nOut of Stock\nCollage\nAliens comes from men\nSOLD\nOut of Stock\nCollage\nMiséricorde\nSOLD",
     "obras": {
       "https://artquemy.com/producto/africa/": {
         "titulo": "Africa",
@@ -2854,9 +2854,9 @@
       },
       "https://artquemy.com/producto/de-la-serie-collage-11/": {
         "titulo": "Dear Léon",
-        "precio": "€80,00",
-        "precio_num": 80.0,
-        "estado": "disponible",
+        "precio": "Precio no disponible",
+        "precio_num": 0.0,
+        "estado": "vendido",
         "url": "https://artquemy.com/producto/de-la-serie-collage-11/"
       },
       "https://artquemy.com/producto/de-la-serie-collage-10/": {
