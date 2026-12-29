@@ -8634,6 +8634,15 @@
       "precio_num": 80.0,
       "tipo": "vendida",
       "url": "https://artquemy.com/producto/de-la-serie-collage-11/"
+    },
+    {
+      "fecha": "29/12/2026 20:41",
+      "artista": "Ciro Marra",
+      "obra": "Ojos Asustados",
+      "precio": "€150,00",
+      "precio_num": 150.0,
+      "tipo": "vendida",
+      "url": "https://artquemy.com/producto/ojos-asustados/"
     }
   ]
 }
