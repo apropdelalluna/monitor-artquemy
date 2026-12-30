@@ -1,15 +1,6 @@
 [
   {
     "tipo": "desaparecida",
-    "titulo": "Pau Casals",
-    "artista": "Catapop",
-    "precio": "€50,00",
-    "precio_num": 50.0,
-    "url": "https://artquemy.com/producto/pau-casals-2/",
-    "fecha": "15/10/2026 14:39"
-  },
-  {
-    "tipo": "desaparecida",
     "titulo": "Montserrat",
     "artista": "Catapop",
     "precio": "€50,00",
@@ -9583,6 +9574,20 @@
         "precio": "€150,00",
         "precio_num": 150.0,
         "url": "https://artquemy.com/producto/ojos-asustados/"
+      }
+    ]
+  },
+  {
+    "fecha": "30/12/2026 07:18",
+    "artista": "Juncosa",
+    "cambios_obras": [
+      {
+        "tipo": "precio_cambiado",
+        "titulo": "Barcelona Medallion",
+        "precio": "€7.500,00",
+        "precio_num": 7500.0,
+        "precio_anterior": "€6.000,00",
+        "url": "https://artquemy.com/producto/barcelona-medallion/"
       }
     ]
   }
